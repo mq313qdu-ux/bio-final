@@ -1,0 +1,10 @@
+{
+  "id": "bio-final",
+  "name": "فاينل البايو",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "bio-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}

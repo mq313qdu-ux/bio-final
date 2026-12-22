@@ -1,0 +1,2234 @@
+[
+  {
+    "id": "bio-p1-q001",
+    "lectureId": "bio-p1",
+    "text": "What should be checked when selecting gloves for handling chemicals?",
+    "options": [
+      "Whether the gloves match the uniform color",
+      "Whether the gloves material is resistant to the chemicals",
+      "Whether the gloves are the largest available",
+      "Whether the gloves can be shared"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q002",
+    "lectureId": "bio-p1",
+    "text": "Which symptoms are mentioned as possible difficulties experienced by some people wearing an N95 respirator?",
+    "options": [
+      "Difficulty breathing or dizziness",
+      "Increased appetite",
+      "Increased visual acuity",
+      "Improved hearing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-p1-q003",
+    "lectureId": "bio-p1",
+    "text": "Which respiratory conditions are specifically mentioned in relation to N95 use?",
+    "options": [
+      "Appendicitis and gallstones",
+      "Asthma and emphysema",
+      "Cataract and glaucoma",
+      "Gastritis and peptic ulcer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q004",
+    "lectureId": "bio-p1",
+    "text": "If contact with biological hazards cannot be prevented, employees should use:",
+    "options": [
+      "Personal protective equipment (PPE)",
+      "Ordinary clothing only",
+      "No additional protection",
+      "Sunglasses only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-p1-q005",
+    "lectureId": "bio-p1",
+    "text": "Which type of respiratory protection is described as providing protection from airborne microorganisms?",
+    "options": [
+      "Ordinary clothing",
+      "N95 or higher-level respirators",
+      "Disposable shoe covers",
+      "Gloves alone"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q006",
+    "lectureId": "bio-p1",
+    "text": "Which of the following is listed as a relevant occupational setting?",
+    "options": [
+      "Healthcare services",
+      "Cleaning services and property management",
+      "Environmental hygiene services",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "bio-p1-q007",
+    "lectureId": "bio-p1",
+    "text": "According to the lecture, how many major routes of entry for microorganisms are described?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Five"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p1-q008",
+    "lectureId": "bio-p1",
+    "text": "What is the best definition of biological hazards?",
+    "options": [
+      "Physical forces that cause injury",
+      "Organisms or organic materials produced by them that are harmful to human health",
+      "Chemical substances used for sterilization",
+      "Radiation emitted by medical equipment"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q009",
+    "lectureId": "bio-p1",
+    "text": "Protective clothing should be waterproof or impervious to liquids mainly to:",
+    "options": [
+      "Protect against contamination by blood, droplets, and other body fluids",
+      "Improve the wearer's vision",
+      "Reduce noise exposure",
+      "Increase body temperature intentionally"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-p1-q010",
+    "lectureId": "bio-p1",
+    "text": "What should be done if protective clothing is found to be damaged?",
+    "options": [
+      "Continue using it",
+      "Replace it",
+      "Share it with another worker",
+      "Store it with clean clothing without inspection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q011",
+    "lectureId": "bio-p1",
+    "text": "Glasses without side shields mainly protect against liquid splashes from:",
+    "options": [
+      "The front",
+      "Every direction equally",
+      "Behind the head only",
+      "Below the feet"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-p1-q012",
+    "lectureId": "bio-p1",
+    "text": "What is described as the fundamental step in the prevention and control of biological hazards?",
+    "options": [
+      "Eliminating the source of contamination",
+      "Wearing sunglasses",
+      "Sharing protective equipment",
+      "Increasing working hours"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-p1-q013",
+    "lectureId": "bio-p1",
+    "text": "A surgical mask mainly gives a barrier against:",
+    "options": [
+      "Airborne microorganisms of small size",
+      "Large respiratory droplets",
+      "Chemical vapors only",
+      "Ionizing radiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p1-q014",
+    "lectureId": "bio-p1",
+    "text": "To reuse an N95 mask, it should be kept in:",
+    "options": [
+      "A plastic bag",
+      "A paper bag",
+      "The worker's pocket",
+      "A shared drawer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q001",
+    "lectureId": "bio-p3",
+    "text": "Permanent infertility in females may occur at doses above approximately:",
+    "options": [
+      "0.1–0.2 Gy",
+      "0.5–1.0 Gy",
+      ">2–3 Gy",
+      ">5–6 Gy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q002",
+    "lectureId": "bio-p3",
+    "text": "How is life-span shortening classically classified?",
+    "options": [
+      "As a deterministic effect with a strict threshold",
+      "As a stochastic effect with no definite threshold",
+      "As an immediate somatic effect exclusive to skin",
+      "As a proven hereditary effect in humans"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q003",
+    "lectureId": "bio-p3",
+    "text": "What radiation dose range causes permanent sterility in males?",
+    "options": [
+      "0.1–0.2 Gy",
+      "0.5–2 Gy",
+      ">3.5–6 Gy",
+      "10–15 Gy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q004",
+    "lectureId": "bio-p3",
+    "text": "What radiation dose range causes temporary sterility for several months in males?",
+    "options": [
+      "0.1–0.2 Gy",
+      "0.65–1.5 Gy",
+      ">3.5–6 Gy",
+      "10–15 Gy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q005",
+    "lectureId": "bio-p3",
+    "text": "Why are females especially vulnerable to radiation-induced gonadal damage?",
+    "options": [
+      "Oocytes constantly regenerate throughout life",
+      "Mature oocytes are completely radioresistant",
+      "Oocytes are not continuously replaced after birth",
+      "Ovaries lack any blood supply"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q006",
+    "lectureId": "bio-p3",
+    "text": "Which statement is correct regarding radiation effects on male fertility?",
+    "options": [
+      "Higher doses cause only temporary infertility in every case",
+      "Lower doses cause temporary infertility; higher doses may cause permanent infertility",
+      "Mature sperm are more radiosensitive than spermatogonia",
+      "Male fertility is completely unaffected by radiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q007",
+    "lectureId": "bio-p3",
+    "text": "The highest risk of structural malformations occurs during which gestational age?",
+    "options": [
+      "0–2 weeks",
+      "2–8 weeks",
+      "8–15 weeks",
+      ">25 weeks"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q008",
+    "lectureId": "bio-p3",
+    "text": "The highest risk of severe intellectual disability and impaired brain growth occurs during which gestational age?",
+    "options": [
+      "0–2 weeks",
+      "2–8 weeks",
+      "8–15 weeks",
+      ">25 weeks"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q009",
+    "lectureId": "bio-p3",
+    "text": "Which statement is correct regarding genetic and hereditary radiation effects based on the text?",
+    "options": [
+      "They are fully proven and confirmed in humans",
+      "They affect only the exposed individual during their lifetime",
+      "They are proven in animals, but no confirmed hereditary radiation effects have been demonstrated in humans so far",
+      "They result from damage to somatic cells like fibroblasts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q010",
+    "lectureId": "bio-p3",
+    "text": "Which of the following is a typical histological finding in the ovary after radiation exposure?",
+    "options": [
+      "Proliferation of new primordial follicles",
+      "Loss of primordial and growing follicles and stromal fibrosis",
+      "Hypertrophy of granulosa cells with increased reserve",
+      "Complete absence of any vascular changes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q011",
+    "lectureId": "bio-p3",
+    "text": "Which germ cells are described as the most radiosensitive?",
+    "options": [
+      "Mature sperm",
+      "Male spermatogonia",
+      "Spermatozoa",
+      "Sertoli cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q012",
+    "lectureId": "bio-p3",
+    "text": "High radiation doses to the testes can cause:",
+    "options": [
+      "Increased sperm count",
+      "Reduced ovarian reserve",
+      "Temporary or permanent sterility",
+      "No change in fertility"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q013",
+    "lectureId": "bio-p3",
+    "text": "In animal studies, embryo loss occurred at doses of:",
+    "options": [
+      "0.1–0.2 Gy",
+      "1–11 Gy",
+      "20–30 Gy",
+      ">50 Gy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q014",
+    "lectureId": "bio-p3",
+    "text": "Which statement is correct regarding life-span shortening?",
+    "options": [
+      "It shortens life directly in every exposed person",
+      "It is a deterministic effect with a strict threshold",
+      "It does not usually shorten life directly; it increases long-term disease risk",
+      "It has been excluded from radiological protection"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q015",
+    "lectureId": "bio-p3",
+    "text": "Fractionated therapy:",
+    "options": [
+      "Never allows any cumulative dose",
+      "Allow higher cumulative doses than a single acute exposure",
+      "Causes permanent sterility",
+      "Has no relation to fertility"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q016",
+    "lectureId": "bio-p3",
+    "text": "Which effect occurs in males at a dose of 0.1–0.2 Gy?",
+    "options": [
+      "Permanent sterility",
+      "Temporary reduction in sperm count",
+      "Temporary sterility for several months",
+      "Testicular necrosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q017",
+    "lectureId": "bio-p3",
+    "text": "What radiation dose range causes a reduction in ovarian follicles in females?",
+    "options": [
+      "0.1–0.2 Gy",
+      "0.5–2 Gy",
+      ">3.5–6 Gy",
+      "10–15 Gy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q018",
+    "lectureId": "bio-p3",
+    "text": "Which effect characterizes radiation exposure during 0–2 weeks (pre-implantation)?",
+    "options": [
+      "Highest risk of structural malformations",
+      "All-or-none effect",
+      "Highest risk of severe intellectual disability",
+      "Childhood cancer risk only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q019",
+    "lectureId": "bio-p3",
+    "text": "Which statement is correct regarding exposure at 15–25 weeks of gestation?",
+    "options": [
+      "Highest risk of malformations",
+      "All-or-none effect",
+      "Childhood cancer risk remains",
+      "No risk of any kind"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-p3-q020",
+    "lectureId": "bio-p3",
+    "text": "Which statement is correct regarding exposure after 25 weeks of gestation?",
+    "options": [
+      "Malformation risk is at its highest",
+      "Malformation risk is low; cancer risk remains",
+      "All-or-none effect occurs",
+      "Cancer risk disappears completely"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-p3-q021",
+    "lectureId": "bio-p3",
+    "text": "Which of the following is a typical histological finding in the testis after radiation exposure?",
+    "options": [
+      "Tightly packed seminiferous tubules",
+      "Proliferation of new spermatogonia",
+      "Germ-cell depletion, tubular atrophy, and vacuolation",
+      "Complete absence of any cellular change"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t5-q001",
+    "lectureId": "bio-t5",
+    "text": "In the lecture, deterministic effects are also referred to as:",
+    "options": [
+      "Tissue reactions",
+      "Random effects",
+      "Heritable effects",
+      "Probability-based effects"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q002",
+    "lectureId": "bio-t5",
+    "text": "In stochastic effects, the severity of the effect is:",
+    "options": [
+      "Independent of the dose that initiated the effect",
+      "Increasing as the dose increases",
+      "Greatest at the lowest doses",
+      "Determined only by the exposed area"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q003",
+    "lectureId": "bio-t5",
+    "text": "What are the main outcomes of stochastic effects according to the lecture?",
+    "options": [
+      "Cancer and heritable effects",
+      "Skin injury and cataract",
+      "Temporary or permanent sterility",
+      "Erythema and epilation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q004",
+    "lectureId": "bio-t5",
+    "text": "Which statement is correct regarding heritable effects based on the text?",
+    "options": [
+      "They are a main stochastic outcome but have not been conclusively shown in humans",
+      "They are fully proven and confirmed in humans",
+      "They are tissue reactions with a strict threshold",
+      "They appear only in the exposed individual"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q005",
+    "lectureId": "bio-t5",
+    "text": "Which of the following are examples of tissue reactions?",
+    "options": [
+      "Skin injury, cataract, and sterility",
+      "Leukemia and thyroid cancer",
+      "Heritable mutations in germ cells",
+      "Breast and lung cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q006",
+    "lectureId": "bio-t5",
+    "text": "Below the threshold dose, a particular tissue reaction is:",
+    "options": [
+      "Always severe",
+      "Not expected",
+      "Expected after every examination",
+      "Inherited by future generations"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q007",
+    "lectureId": "bio-t5",
+    "text": "What is described as the main established stochastic outcome?",
+    "options": [
+      "Cancer",
+      "Cataract",
+      "Skin erythema",
+      "Temporary sterility"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q008",
+    "lectureId": "bio-t5",
+    "text": "In the development of cancer, \"faulty repair\" means:",
+    "options": [
+      "A mutation may persist if repair is inaccurate or incomplete",
+      "DNA is repaired correctly without any mutation",
+      "The altered cell dies and is replaced",
+      "Repair occurs only in germ cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q009",
+    "lectureId": "bio-t5",
+    "text": "Which of the following are examples of radiation-associated cancers?",
+    "options": [
+      "Leukemia, thyroid, breast, lung, and skin cancers",
+      "Cataract and glaucoma",
+      "Pneumonitis and enteritis only",
+      "Hypothyroidism and sterility"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q010",
+    "lectureId": "bio-t5",
+    "text": "Which statement is correct regarding cancer risk after radiation exposure?",
+    "options": [
+      "Risk increases with dose, but cancer is never guaranteed",
+      "Cancer is guaranteed after every exposure",
+      "Risk decreases as dose increases",
+      "Cancer occurs only after very low doses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q011",
+    "lectureId": "bio-t5",
+    "text": "According to the mechanism described, ionizing radiation causes DNA damage through:",
+    "options": [
+      "Direct ionization and indirect damage",
+      "Magnetic fields and radiofrequency pulses",
+      "Sound waves reflected from tissues",
+      "Heat production in the skin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q012",
+    "lectureId": "bio-t5",
+    "text": "Which pairing is correct?",
+    "options": [
+      "Somatic cell → possible cancer; germ cell → possible heritable change",
+      "Somatic cell → heritable change; germ cell → skin injury",
+      "Both cell types → only tissue reactions",
+      "Neither cell type is affected by radiation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q013",
+    "lectureId": "bio-t5",
+    "text": "Which outcome follows correct repair of radiation-induced DNA damage?",
+    "options": [
+      "The cell may recover without a lasting mutation",
+      "The cell undergoes malignant transformation",
+      "The cell carries a persistent mutation",
+      "A heritable change is guaranteed"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q014",
+    "lectureId": "bio-t5",
+    "text": "Extensive cell loss after severe DNA damage contributes to:",
+    "options": [
+      "Tissue reactions",
+      "Heritable effects only",
+      "Improved tissue function",
+      "Correct repair"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q015",
+    "lectureId": "bio-t5",
+    "text": "Early transient erythema, a possible skin manifestation of radiation injury, refers to:",
+    "options": [
+      "Temporary redness shortly after exposure",
+      "Permanent hair loss",
+      "Wet peeling of the skin",
+      "Lens opacity"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q016",
+    "lectureId": "bio-t5",
+    "text": "Among the possible clinical manifestations in the skin, moist desquamation is described as:",
+    "options": [
+      "Dry peeling of the epidermis",
+      "Wet peeling with loss of the skin barrier",
+      "Temporary redness only",
+      "Hair loss only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q017",
+    "lectureId": "bio-t5",
+    "text": "Among the skin effects of radiation, epilation refers to:",
+    "options": [
+      "Dry peeling of the epidermis",
+      "Temporary redness only",
+      "Temporary or permanent hair loss",
+      "Lens opacity"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t5-q018",
+    "lectureId": "bio-t5",
+    "text": "Late atrophy, fibrosis, telangiectasia, or non-healing change are characteristic of:",
+    "options": [
+      "Chronic radiation dermatitis",
+      "Main erythema",
+      "Dry desquamation",
+      "Moist desquamation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q019",
+    "lectureId": "bio-t5",
+    "text": "Radiation-associated cataract is classified as:",
+    "options": [
+      "A deterministic tissue-reaction effect",
+      "A stochastic effect with no threshold",
+      "A proven heritable effect",
+      "An effect seen only after MRI"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q020",
+    "lectureId": "bio-t5",
+    "text": "Cumulative occupational exposure of the lens is especially relevant in:",
+    "options": [
+      "Fluoroscopy and interventional procedures",
+      "MRI and ultrasound examinations",
+      "Routine optimized dental imaging",
+      "Mammography screening only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q021",
+    "lectureId": "bio-t5",
+    "text": "Which practical protection measure for radiology staff is correct?",
+    "options": [
+      "Stand as close as possible to the source",
+      "Maximize distance, minimize time, and never enter the primary beam",
+      "Enter the primary beam when needed",
+      "Avoid ceiling-suspended shields and lead glasses"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q022",
+    "lectureId": "bio-t5",
+    "text": "Exposure of a substantial bone-marrow volume may cause:",
+    "options": [
+      "Anemia, leukopenia/neutropenia, and thrombocytopenia",
+      "Polycythemia, leukocytosis, and thrombocytosis",
+      "Hypertension and tachycardia",
+      "Only increased red-cell production"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q023",
+    "lectureId": "bio-t5",
+    "text": "Sufficient abdominal exposure may injure the intestinal mucosa, causing:",
+    "options": [
+      "Nausea and vomiting, diarrhea and fluid loss, and enteritis",
+      "Radiation pneumonitis and late pulmonary fibrosis",
+      "Hypothyroidism and glandular atrophy",
+      "Increased appetite in every case"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q024",
+    "lectureId": "bio-t5",
+    "text": "According to the lecture, thoracic irradiation may cause:",
+    "options": [
+      "Radiation pneumonitis, followed by late pulmonary fibrosis",
+      "Hypothyroidism and glandular atrophy",
+      "Mucosal injury and enteritis",
+      "Asthma in every exposed patient"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q025",
+    "lectureId": "bio-t5",
+    "text": "Which statement correctly distinguishes thyroid cancer from hypothyroidism?",
+    "options": [
+      "Thyroid cancer is a stochastic outcome; hypothyroidism is a tissue reaction",
+      "Both are always stochastic",
+      "Both are always deterministic",
+      "Hypothyroidism is never radiation-related"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q026",
+    "lectureId": "bio-t5",
+    "text": "Which statement correctly distinguishes infertility from a heritable mutation in a germ cell?",
+    "options": [
+      "Infertility is a tissue reaction; a heritable mutation is a stochastic concern",
+      "Both are always stochastic",
+      "Both are always deterministic",
+      "Infertility is never radiation-related"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q027",
+    "lectureId": "bio-t5",
+    "text": "Tissue reactions may be classified by timing as:",
+    "options": [
+      "Early (acute) or late (delayed/chronic)",
+      "Only immediate",
+      "Only inherited",
+      "Only childhood effects"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q028",
+    "lectureId": "bio-t5",
+    "text": "The threshold dose for a tissue reaction:",
+    "options": [
+      "Is identical for every tissue and exposure",
+      "Generally varies by tissue and exposure conditions",
+      "Never changes with exposure conditions",
+      "Applies only to the thyroid"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q029",
+    "lectureId": "bio-t5",
+    "text": "Which statement best describes tissue reactions in routine optimized diagnostic imaging?",
+    "options": [
+      "They are expected after every examination",
+      "They are associated with sufficiently high local doses, not routine optimized imaging",
+      "They occur only after MRI",
+      "They are unrelated to local dose"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q030",
+    "lectureId": "bio-t5",
+    "text": "Which comparison is correct?",
+    "options": [
+      "Stochastic effects: probability increases with dose; tissue reactions: severity increases above threshold",
+      "Stochastic effects: severity increases above threshold; tissue reactions: no threshold",
+      "Both have no threshold",
+      "Neither is dose-related"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q031",
+    "lectureId": "bio-t5",
+    "text": "For radiation-protection purposes, stochastic effects are generally assumed to have:",
+    "options": [
+      "A fixed threshold dose",
+      "No threshold dose",
+      "A threshold only in children",
+      "A threshold only for skin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q032",
+    "lectureId": "bio-t5",
+    "text": "As radiation dose increases, what happens to the probability of a stochastic effect?",
+    "options": [
+      "It generally increases",
+      "It always decreases",
+      "It remains exactly constant",
+      "It becomes zero"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q033",
+    "lectureId": "bio-t5",
+    "text": "During clonal expansion in cancer development:",
+    "options": [
+      "Further changes may contribute to malignant transformation",
+      "The mutation is always completely repaired",
+      "The altered cell stops dividing permanently",
+      "Only tissue reactions occur"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q034",
+    "lectureId": "bio-t5",
+    "text": "Local deterministic tissue reactions often reflect:",
+    "options": [
+      "Cell killing or loss of tissue function",
+      "Increased cell production",
+      "Heritable mutations only",
+      "Random probability-based events"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q035",
+    "lectureId": "bio-t5",
+    "text": "Which pairing of target tissue and tissue reaction is correct?",
+    "options": [
+      "Skin → erythema, desquamation, ulceration",
+      "Eye lens → hypothyroidism",
+      "Marrow → cataract",
+      "Gut → pneumonitis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q036",
+    "lectureId": "bio-t5",
+    "text": "According to the examples by target tissue, which pairing is correct?",
+    "options": [
+      "Gut → mucosal injury / enteritis; Marrow → reduced blood-cell production",
+      "Gut → cataract; Marrow → erythema",
+      "Lung → enteritis; Thyroid → ulceration",
+      "Skin → reduced blood-cell production"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q037",
+    "lectureId": "bio-t5",
+    "text": "Main erythema is described as:",
+    "options": [
+      "Temporary redness shortly after exposure",
+      "More persistent inflammatory redness",
+      "Wet peeling with loss of the skin barrier",
+      "Permanent hair loss"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q038",
+    "lectureId": "bio-t5",
+    "text": "Dry desquamation refers to:",
+    "options": [
+      "Dry peeling of the epidermis",
+      "Wet peeling with loss of the skin barrier",
+      "More persistent inflammatory redness",
+      "Late atrophy and telangiectasia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q039",
+    "lectureId": "bio-t5",
+    "text": "Ulceration / necrosis of the skin is described as:",
+    "options": [
+      "Severe injury at very high local doses",
+      "Temporary redness at low doses",
+      "An effect expected after every examination",
+      "A stochastic effect with no threshold"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q040",
+    "lectureId": "bio-t5",
+    "text": "In the gastrointestinal tract, ulceration occurs:",
+    "options": [
+      "After every diagnostic examination",
+      "At high doses",
+      "Only at very low doses",
+      "Never after radiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t5-q041",
+    "lectureId": "bio-t5",
+    "text": "Large whole-body exposures can produce:",
+    "options": [
+      "Acute gastrointestinal radiation syndrome",
+      "Improved intestinal absorption",
+      "Cataract only",
+      "No abdominal effects"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q042",
+    "lectureId": "bio-t5",
+    "text": "Which statement is correct regarding bone-marrow suppression?",
+    "options": [
+      "Anemia reduces red-cell production; leukopenia increases infection risk; thrombocytopenia increases bleeding risk",
+      "Thrombocytopenia increases infection risk only",
+      "Anemia increases bleeding risk only",
+      "Marrow suppression never affects blood counts"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q043",
+    "lectureId": "bio-t5",
+    "text": "Neck irradiation may impair thyroid function, causing:",
+    "options": [
+      "Hypothyroidism",
+      "Hyperthyroidism",
+      "Thyroid hypertrophy only",
+      "No change in thyroid function"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q044",
+    "lectureId": "bio-t5",
+    "text": "Sufficient abdominal exposure may injure the:",
+    "options": [
+      "Intestinal mucosa",
+      "Cartilage",
+      "Skeletal muscle",
+      "The epidermis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q045",
+    "lectureId": "bio-t5",
+    "text": "Which statement correctly distinguishes radiation damage in somatic and germ cells?",
+    "options": [
+      "Somatic cell → possible cancer; germ cell → possible heritable change",
+      "Both always cause cancer",
+      "Both always cause heritable change",
+      "Germ cells are never affected by radiation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t5-q046",
+    "lectureId": "bio-t5",
+    "text": "Stochastic effects are described as random because they:",
+    "options": [
+      "May or may not occur in an exposed individual",
+      "Always occur above a fixed threshold",
+      "Occur in every exposed individual",
+      "Occur only after MRI"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q001",
+    "lectureId": "bio-leuk",
+    "text": "Leukemia is a malignancy that primarily affects which tissue?",
+    "options": [
+      "Bone marrow and blood-forming tissues",
+      "Cartilage",
+      "Skeletal muscle",
+      "The epidermis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q002",
+    "lectureId": "bio-leuk",
+    "text": "In leukemia, abnormal blast cells may crowd out normal blood-cell production. Which combination may result?",
+    "options": [
+      "Anemia, thrombocytopenia, and increased infection risk",
+      "Polycythemia, thrombocytosis, and reduced infection risk",
+      "Only hypertension",
+      "Only increased red-cell production"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q003",
+    "lectureId": "bio-leuk",
+    "text": "The four major leukemia categories are organized according to:",
+    "options": [
+      "Acute or chronic progression and lymphoid or myeloid lineage",
+      "Patient height and weight",
+      "Blood group and Rh factor",
+      "Anatomic location only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q004",
+    "lectureId": "bio-leuk",
+    "text": "Which leukemia is the most common type in children?",
+    "options": [
+      "Chronic lymphocytic leukemia",
+      "Acute lymphoblastic leukemia",
+      "Chronic myeloid leukemia",
+      "Acute myeloid leukemia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-leuk-q005",
+    "lectureId": "bio-leuk",
+    "text": "Chronic myeloid leukemia (CML) is linked to which chromosomal abnormality?",
+    "options": [
+      "Philadelphia chromosome (BCR-ABL)",
+      "Trisomy 21 (Down syndrome)",
+      "Monosomy X (Turner syndrome)",
+      "Fragile X chromosome (FMR1)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q006",
+    "lectureId": "bio-leuk",
+    "text": "Which pattern matches the illustrative CBC in the supplied leukemia report?",
+    "options": [
+      "High WBC count with low hemoglobin and low platelets",
+      "Low WBC count with high hemoglobin and high platelets",
+      "Normal counts in every cell line",
+      "High hemoglobin with isolated high platelets"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q007",
+    "lectureId": "bio-leuk",
+    "text": "Thrombocytopenia means:",
+    "options": [
+      "A reduced platelet count",
+      "An increased platelet count",
+      "A reduced hemoglobin level",
+      "An increased red-cell count"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q008",
+    "lectureId": "bio-leuk",
+    "text": "Which finding may be seen on a peripheral blood film in acute leukemia?",
+    "options": [
+      "Abundant abnormal immature blast cells",
+      "Only mature normal neutrophils",
+      "Absence of all red cells in every case",
+      "Excessive normal platelets"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q009",
+    "lectureId": "bio-leuk",
+    "text": "According to the supplied report, a common site for bone marrow sampling is the:",
+    "options": [
+      "Posterior iliac crest",
+      "Radius",
+      "Patella",
+      "Clavicle"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q010",
+    "lectureId": "bio-leuk",
+    "text": "In a hypercellular bone marrow, what percentage of blast cells confirms acute leukemia?",
+    "options": [
+      "≥5%",
+      "≥10%",
+      "≥20%",
+      "≥90%"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-leuk-q011",
+    "lectureId": "bio-leuk",
+    "text": "Which of the following is a clinical role of bone marrow biopsy?",
+    "options": [
+      "Confirms the exact leukemia subtype",
+      "Measures blood pressure only",
+      "Replaces all blood tests",
+      "Determines blood group and Rh factor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q012",
+    "lectureId": "bio-leuk",
+    "text": "Bone marrow biopsy enables which type of testing?",
+    "options": [
+      "Cytogenetic testing (BCR-ABL)",
+      "Hormonal testing (TSH)",
+      "Cardiac testing (ECG)",
+      "Pulmonary testing (PFT)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q013",
+    "lectureId": "bio-leuk",
+    "text": "Examples of immunotherapy for selected leukemia patients include:",
+    "options": [
+      "Antibiotics and antifungals",
+      "Monoclonal antibodies and CAR T-cell therapy",
+      "Red blood cell and platelet transfusions",
+      "High-energy radiation in specific situations"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-leuk-q014",
+    "lectureId": "bio-leuk",
+    "text": "Which statement best describes stem cell transplantation in leukemia?",
+    "options": [
+      "Replaces diseased blood-forming cells with healthy stem cells after intensive treatment",
+      "Is a routine treatment for every patient",
+      "Uses medicines that act on specific genetic changes",
+      "Increases the number of blast cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q015",
+    "lectureId": "bio-leuk",
+    "text": "Active monitoring without immediate treatment may be used for some patients with:",
+    "options": [
+      "Fast-growing acute leukemias",
+      "Slow-growing chronic leukemias",
+      "Acute lymphoblastic leukemia in children",
+      "Every newly diagnosed patient"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-leuk-q016",
+    "lectureId": "bio-leuk",
+    "text": "Which fast-growing leukemia is the most common acute type in adults?",
+    "options": [
+      "Acute myeloid leukemia",
+      "Acute lymphoblastic leukemia",
+      "Chronic lymphocytic leukemia",
+      "Chronic myeloid leukemia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q017",
+    "lectureId": "bio-leuk",
+    "text": "Chronic lymphocytic leukemia (CLL) is described as:",
+    "options": [
+      "Slow-growing; predominantly affects older adults",
+      "Fast-growing; most common type in children",
+      "Fast-growing; most common acute type in adults",
+      "Slow onset; linked to Philadelphia chromosome"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q018",
+    "lectureId": "bio-leuk",
+    "text": "According to the supplied report, acute lymphoblastic leukemia accounts for what share of pediatric leukemia cases?",
+    "options": [
+      "75%–80%",
+      "~15%–20%",
+      "<3%",
+      "<1%"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q019",
+    "lectureId": "bio-leuk",
+    "text": "Which leukemia is rare in children, with a pediatric share of <1%?",
+    "options": [
+      "Acute lymphoblastic leukemia",
+      "Chronic lymphocytic leukemia",
+      "Acute myeloid leukemia",
+      "Chronic myeloid leukemia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-leuk-q020",
+    "lectureId": "bio-leuk",
+    "text": "On the peripheral blood film, proliferation of blast cells is shown by white blood cells exceeding:",
+    "options": [
+      "90%",
+      "80%",
+      "20%",
+      "10%"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q021",
+    "lectureId": "bio-leuk",
+    "text": "In the illustrative CBC, a white blood cell count of 75,000/µL indicates:",
+    "options": [
+      "Leukopenia",
+      "High white blood cells (Leukocytosis)",
+      "Thrombocytopenia",
+      "Anemia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-leuk-q022",
+    "lectureId": "bio-leuk",
+    "text": "In the illustrative CBC, low hemoglobin (8.5 g/dL) is interpreted as:",
+    "options": [
+      "Anemia (fatigue and pallor)",
+      "Leukocytosis",
+      "Thrombocytosis",
+      "Polycythemia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q023",
+    "lectureId": "bio-leuk",
+    "text": "On the peripheral blood film, red blood cell deficiency appears as:",
+    "options": [
+      "Marked pallor and reduced red blood cell density",
+      "Increased red blood cell density",
+      "Abundant mature red cells",
+      "Normal red cell appearance"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-leuk-q024",
+    "lectureId": "bio-leuk",
+    "text": "\"Absence of mature cells\" on the peripheral blood film means:",
+    "options": [
+      "Normal mature leukocytes are largely replaced by blasts",
+      "Blasts are completely absent",
+      "Only mature neutrophils are present",
+      "Platelets replace all white cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q001",
+    "lectureId": "bio-t1",
+    "text": "Radiation is best defined as:",
+    "options": [
+      "The emission of energy as electromagnetic waves or particles",
+      "The absorption of sound by tissue",
+      "A chemical reaction inside cells",
+      "Heat produced by friction"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q002",
+    "lectureId": "bio-t1",
+    "text": "Which of the following are examples of non-ionizing radiation?",
+    "options": [
+      "Gamma rays and x-rays",
+      "Visible light and radio waves",
+      "Alpha particles and protons",
+      "Neutrons and heavy ions"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q003",
+    "lectureId": "bio-t1",
+    "text": "Ionizing radiation is described as radiation that:",
+    "options": [
+      "Has enough energy to knock electrons from atoms",
+      "Has insufficient energy to remove electrons",
+      "Never interacts with tissue",
+      "Is used only for heating"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q004",
+    "lectureId": "bio-t1",
+    "text": "Radiation with insufficient energy to remove electrons from atoms is described as:",
+    "options": [
+      "Ionizing radiation",
+      "Non-ionizing radiation",
+      "Directly ionizing radiation",
+      "Indirectly ionizing radiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q005",
+    "lectureId": "bio-t1",
+    "text": "Radiobiology is best described as:",
+    "options": [
+      "The study of ionizing-radiation effects on living organisms",
+      "The study of sound waves in tissue",
+      "The study of plant growth only",
+      "The study of MRI magnets"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q006",
+    "lectureId": "bio-t1",
+    "text": "Which particles are classified as directly ionizing (charged particles)?",
+    "options": [
+      "X-rays and gamma rays only",
+      "Alpha particles and heavy ions",
+      "Neutrons only",
+      "Visible light and radio waves"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q007",
+    "lectureId": "bio-t1",
+    "text": "Which of the following are classified as indirectly ionizing (neutral particles)?",
+    "options": [
+      "Alpha particles and protons",
+      "Electrons only",
+      "Gamma rays and neutrons",
+      "Heavy ions only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t1-q008",
+    "lectureId": "bio-t1",
+    "text": "According to the law of Bergonie and Tribondeau, which cells are radiosensitive?",
+    "options": [
+      "Mature cells",
+      "Stem cells",
+      "Adult nerve cells only",
+      "Adult bone cells only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q009",
+    "lectureId": "bio-t1",
+    "text": "Based on the law of Bergonie and Tribondeau, which tissues are radiosensitive?",
+    "options": [
+      "Younger tissues and organs, and tissues with high metabolic activity",
+      "Mature tissues with low metabolic activity",
+      "Only adult nerve tissue",
+      "Only tissues exposed to MRI"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q010",
+    "lectureId": "bio-t1",
+    "text": "A high proliferation rate for cells and a high growth rate for tissues result in:",
+    "options": [
+      "Decreased radiosensitivity",
+      "No change in sensitivity",
+      "Increased radiosensitivity",
+      "Complete radioresistance"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t1-q011",
+    "lectureId": "bio-t1",
+    "text": "Linear Energy Transfer (LET) is best described as:",
+    "options": [
+      "The number of ionizations radiation causes per unit distance",
+      "The total weight of the patient",
+      "The time needed to repair DNA",
+      "The number of cells in an organ"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q012",
+    "lectureId": "bio-t1",
+    "text": "Which statement is correct regarding heavy, highly charged particles such as alpha particles?",
+    "options": [
+      "They penetrate very deeply with no energy loss",
+      "They lose energy rapidly with distance and do not penetrate deeply",
+      "They have no charge",
+      "They always have a low LET"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q013",
+    "lectureId": "bio-t1",
+    "text": "In general, which radiations usually have a low LET?",
+    "options": [
+      "Gamma rays and beta particles",
+      "Alpha particles and neutrons",
+      "Protons and heavy ions",
+      "Alpha particles only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q014",
+    "lectureId": "bio-t1",
+    "text": "What is the approximate LET of diagnostic x-rays?",
+    "options": [
+      "3 keV/μm",
+      "30 keV/μm",
+      "100 keV/μm",
+      "300 keV/μm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q015",
+    "lectureId": "bio-t1",
+    "text": "Which radiation has a high LET of about 100.0 keV/μm?",
+    "options": [
+      "Diagnostic x-rays",
+      "Gamma rays",
+      "Alpha particles",
+      "High-energy beta particles"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t1-q016",
+    "lectureId": "bio-t1",
+    "text": "According to the key points about LET, LET is described as:",
+    "options": [
+      "Absorbed dose in gray",
+      "Potential ionization",
+      "Dose rate per minute",
+      "Tissue weighting factor"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q017",
+    "lectureId": "bio-t1",
+    "text": "LET is expressed in units of:",
+    "options": [
+      "Gray per minute",
+      "Kiloelectron volt per micrometer (keV/μm)",
+      "Millisievert per year",
+      "Hounsfield units"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q018",
+    "lectureId": "bio-t1",
+    "text": "As the LET of radiation increases, the ability to produce a biologic response:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Stays exactly the same",
+      "Disappears completely"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q019",
+    "lectureId": "bio-t1",
+    "text": "Relative Biologic Effectiveness (RBE) is defined as:",
+    "options": [
+      "The ratio of biological effectiveness of one type of ionizing radiation relative to another",
+      "The weight of the radiation source",
+      "The time of exposure only",
+      "The distance from the x-ray tube"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q020",
+    "lectureId": "bio-t1",
+    "text": "Which statement is correct regarding the relationship between LET and RBE?",
+    "options": [
+      "RBE always decreases as LET increases",
+      "RBE rises with LET, peaks, then falls because overkill effect",
+      "RBE is unrelated to LET",
+      "RBE rises with LET without limit"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q021",
+    "lectureId": "bio-t1",
+    "text": "What is the quality factor (QF) of fast neutrons?",
+    "options": [
+      "1",
+      "3",
+      "10",
+      "20"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t1-q022",
+    "lectureId": "bio-t1",
+    "text": "Which radiation has a quality factor (QF) of 3?",
+    "options": [
+      "Fast neutrons",
+      "Thermal neutrons",
+      "Alpha particles",
+      "Beta particles"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q023",
+    "lectureId": "bio-t1",
+    "text": "What is the quality factor (QF) of alpha particles?",
+    "options": [
+      "3",
+      "10",
+      "20",
+      "100"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t1-q024",
+    "lectureId": "bio-t1",
+    "text": "Which radiations have a quality factor (QF) of 1?",
+    "options": [
+      "Gamma rays, x-rays, and beta particles",
+      "Alpha particles and fast neutrons",
+      "Thermal neutrons only",
+      "Alpha particles only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t1-q025",
+    "lectureId": "bio-t1",
+    "text": "Protraction refers to:",
+    "options": [
+      "Dividing the dose into small fractions with intervals",
+      "A continuous low dose rate over a long time",
+      "A single very high dose",
+      "Doubling the dose rate"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t1-q026",
+    "lectureId": "bio-t1",
+    "text": "Fractionation refers to:",
+    "options": [
+      "Total dose split into small doses with intervals",
+      "A continuous low dose rate",
+      "Giving the total dose at once",
+      "Increasing the dose rate"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q001",
+    "lectureId": "bio-t2",
+    "text": "During 0–2 weeks, doses much higher than which value are required to cause a miscarriage?",
+    "options": [
+      "5 mSv",
+      "50 mSv",
+      "200 mSv",
+      "1000 mSv"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t2-q002",
+    "lectureId": "bio-t2",
+    "text": "During which period is the fetus completely developed and more resistant to the developmental effects of radiation?",
+    "options": [
+      "16 weeks onward",
+      "8–15 weeks",
+      "3–8 weeks",
+      "0–2 weeks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q003",
+    "lectureId": "bio-t2",
+    "text": "Fetal doses in excess of 10 Rem (100 mSv) can potentially result in:",
+    "options": [
+      "Some reduction of IQ",
+      "Increased IQ",
+      "Immediate death in every case",
+      "No effect at all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q004",
+    "lectureId": "bio-t2",
+    "text": "Fetal doses in the range of 100 Rem during 16–25 weeks can result in:",
+    "options": [
+      "Improved brain growth",
+      "Severe mental retardation and microcephaly",
+      "Only skin redness",
+      "Increased birth weight"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t2-q005",
+    "lectureId": "bio-t2",
+    "text": "According to the lecture, malformations have a threshold of about:",
+    "options": [
+      "2 Rem",
+      "10 Rem",
+      "20 Rem or higher",
+      "500 Rem"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t2-q006",
+    "lectureId": "bio-t2",
+    "text": "Severe abnormalities in the human embryo were observed between which weeks of gestation?",
+    "options": [
+      "0 and 2 weeks",
+      "4 and 11 weeks",
+      "16 and 20 weeks",
+      "After 30 weeks"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t2-q007",
+    "lectureId": "bio-t2",
+    "text": "Irradiation after 30 weeks of gestation caused:",
+    "options": [
+      "All-or-none effects",
+      "Functional disabilities",
+      "Severe structural malformations of the heart",
+      "No effect in any case"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t2-q008",
+    "lectureId": "bio-t2",
+    "text": "What are the three important stages of development following conception?",
+    "options": [
+      "Pre-implantation, organogenesis, and fetal development",
+      "Birth, childhood, and adulthood",
+      "Bilaminar, trilaminar, and adulthood",
+      "Infancy, childhood, and adolescence"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q009",
+    "lectureId": "bio-t2",
+    "text": "Which phase of the embryo has the greatest sensitivity to the lethal effects of ionizing radiation?",
+    "options": [
+      "Pre-implantation (days 0 to 14)",
+      "Fetal development after 30 weeks",
+      "Organogenesis only",
+      "Adulthood"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q010",
+    "lectureId": "bio-t2",
+    "text": "Which of the following are listed as radiation risks to the fetus?",
+    "options": [
+      "Lethal effects and prenatal or neonatal death",
+      "Carcinogenesis and neurological effects",
+      "Sterility and germ cell mutations",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "bio-t2-q011",
+    "lectureId": "bio-t2",
+    "text": "A mutagen is:",
+    "options": [
+      "A type of fetal organ",
+      "A unit of radiation dose",
+      "An agent that can cause genetic mutations",
+      "A protective lead apron"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t2-q012",
+    "lectureId": "bio-t2",
+    "text": "Malformations caused during major organogenesis are described as:",
+    "options": [
+      "Stochastic with no threshold",
+      "Never related to dose",
+      "Deterministic in character with a threshold",
+      "Inherited only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t2-q013",
+    "lectureId": "bio-t2",
+    "text": "Which period is more sensitive to radiation?",
+    "options": [
+      "8–15 weeks",
+      "16–25 weeks",
+      "0–2 weeks",
+      "After 30 weeks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q014",
+    "lectureId": "bio-t2",
+    "text": "During the most sensitive period, the fraction of those exposed who became severely mentally retarded increased by approximately:",
+    "options": [
+      "0.04 per Sv",
+      "0.4 per Sv",
+      "4 per Sv",
+      "40 per Sv"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t2-q015",
+    "lectureId": "bio-t2",
+    "text": "Which statement is correct regarding IQ and radiation dose?",
+    "options": [
+      "A general downward shift in IQ is observed, and the shift is proportional to dose",
+      "IQ increases with dose",
+      "IQ is never affected by dose",
+      "The shift is independent of dose"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q016",
+    "lectureId": "bio-t2",
+    "text": "During 8–25 weeks post-conception, which system is particularly sensitive to radiation?",
+    "options": [
+      "Central nervous system (CNS)",
+      "Skeletal muscle",
+      "Skin only",
+      "Adult bone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t2-q017",
+    "lectureId": "bio-t2",
+    "text": "Which period is described as a less sensitive period for the central nervous system?",
+    "options": [
+      "8–15 weeks",
+      "16–25 weeks",
+      "0–2 weeks",
+      "3–8 weeks"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t3-q001",
+    "lectureId": "bio-t3",
+    "text": "Which comparison is correct?",
+    "options": [
+      "Stochastic effects: probability increases with dose; deterministic effects: have a threshold and severity increases with dose",
+      "Stochastic effects: have a threshold; deterministic effects: no threshold",
+      "Both have no threshold",
+      "Neither is related to dose"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t3-q002",
+    "lectureId": "bio-t3",
+    "text": "What is the main risk focus of radiation exposure?",
+    "options": [
+      "Radiation-induced cancer and heritable effects",
+      "Skin erythema and hair loss",
+      "Cataract and sterility only",
+      "Fractures and burns"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t3-q003",
+    "lectureId": "bio-t3",
+    "text": "Relative Risk (RR) is calculated as:",
+    "options": [
+      "Exposed − Unexposed",
+      "Exposed ÷ Unexposed",
+      "RR − 1",
+      "Exposed × Unexposed"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t3-q004",
+    "lectureId": "bio-t3",
+    "text": "Which statement is correct regarding Absolute Risk (AR)?",
+    "options": [
+      "It is a relative measure calculated as RR − 1",
+      "It is an absolute measure (Exposed − Unexposed) that shows the number of extra cases",
+      "It is calculated as Exposed ÷ Unexposed",
+      "It has no use in public health"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t3-q005",
+    "lectureId": "bio-t3",
+    "text": "Which statement is correct regarding risk measures?",
+    "options": [
+      "RR and ERR are relative measures; AR is an absolute measure",
+      "All three are absolute measures",
+      "AR is relative; RR is absolute",
+      "None of them measures risk"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t3-q006",
+    "lectureId": "bio-t3",
+    "text": "A large RR does not always mean a large number of additional cases if:",
+    "options": [
+      "The baseline incidence is low",
+      "The baseline incidence is high",
+      "The dose is very high",
+      "The population is large"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t3-q007",
+    "lectureId": "bio-t3",
+    "text": "Which pairing of risk measure and its best use is correct?",
+    "options": [
+      "RR → dose-response modeling; ERR → comparing populations",
+      "RR → comparing populations; ERR → dose-response modeling",
+      "AR → comparing blood groups",
+      "ERR → measuring absorbed dose"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q001",
+    "lectureId": "bio-t4",
+    "text": "In diagnostic imaging, the total transfer of energy from the x-ray photon to patient tissues is called:",
+    "options": [
+      "Transmission",
+      "Absorption",
+      "Scattering",
+      "Reflection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q002",
+    "lectureId": "bio-t4",
+    "text": "According to the direct theory, cell damage results when ionizing radiation:",
+    "options": [
+      "Is absorbed by water to form toxins",
+      "Directly hits critical targets within the cell, DNA, membranes, and proteins",
+      "Never reaches the cell",
+      "Only heats the skin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q003",
+    "lectureId": "bio-t4",
+    "text": "According to the indirect theory, x-ray photons absorbed by water within a cell form:",
+    "options": [
+      "Red blood cells",
+      "Free radicals that combine to form toxins",
+      "New DNA strands",
+      "Calcium deposits"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q004",
+    "lectureId": "bio-t4",
+    "text": "Which comparison of direct and indirect injuries is correct?",
+    "options": [
+      "Direct injuries occur frequently; indirect injuries occur infrequently",
+      "Direct injuries occur infrequently; indirect injuries occur frequently",
+      "Both always occur equally in every exposure",
+      "Both never occur in diagnostic imaging"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q005",
+    "lectureId": "bio-t4",
+    "text": "Indirect injuries occur frequently because of:",
+    "options": [
+      "The high water content of cells",
+      "The low water content of cells",
+      "The absence of water in cells",
+      "The thickness of bone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q006",
+    "lectureId": "bio-t4",
+    "text": "The time that elapses between exposure to ionizing radiation and the appearance of clinical signs is called:",
+    "options": [
+      "The latent period",
+      "The period of injury",
+      "The recovery period",
+      "The cumulative period"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q007",
+    "lectureId": "bio-t4",
+    "text": "The more radiation received and the faster the dose rate:",
+    "options": [
+      "The shorter the latent period",
+      "The longer the latent period",
+      "The latent period disappears completely",
+      "The recovery period becomes infinite"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q008",
+    "lectureId": "bio-t4",
+    "text": "Cell death, broken chromosomes, and abnormal mitotic activity may occur during which stage of radiation injury?",
+    "options": [
+      "The latent period",
+      "The period of injury",
+      "The recovery period",
+      "Before any exposure"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q009",
+    "lectureId": "bio-t4",
+    "text": "Which possible cell outcome may lead to a tumor or malignancy?",
+    "options": [
+      "The cell is unaffected",
+      "The cell repairs incorrectly or abnormally",
+      "The cell dies and is replaced normally",
+      "The cell repairs and functions normally"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q010",
+    "lectureId": "bio-t4",
+    "text": "According to the lecture, the possible outcomes of an irradiated cell are:",
+    "options": [
+      "Unaffected, repairs normally, dies and is replaced, doubles its function, or becomes permanently resistant",
+      "Unaffected, repairs normally, dies and is replaced, repairs with reduced function, or repairs abnormally",
+      "Always dies and always forms a tumor",
+      "Never dies and never needs repair"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q011",
+    "lectureId": "bio-t4",
+    "text": "Compared with exposure of a small local area, whole-body exposure produces:",
+    "options": [
+      "Fewer adverse effects",
+      "No systemic effects",
+      "More adverse systemic effects",
+      "Only local skin effects"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t4-q012",
+    "lectureId": "bio-t4",
+    "text": "Dose rate is calculated as:",
+    "options": [
+      "Dose × Time",
+      "Time ÷ Dose",
+      "Dose ÷ Time",
+      "Dose − Time"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "bio-t4-q013",
+    "lectureId": "bio-t4",
+    "text": "Why does more radiation damage occur with a high dose rate?",
+    "options": [
+      "Rapid delivery improves repair",
+      "Rapid delivery does not allow cellular damage to be repaired effectively",
+      "High dose rate reduces ionization",
+      "Dose rate has no effect on damage"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q014",
+    "lectureId": "bio-t4",
+    "text": "Which cells are generally more sensitive to radiation?",
+    "options": [
+      "Mature, specialized cells",
+      "Rapidly dividing cells and young cells",
+      "Adult nerve cells",
+      "Adult bone cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q015",
+    "lectureId": "bio-t4",
+    "text": "Which of the following tissues has high radiosensitivity?",
+    "options": [
+      "Bone marrow",
+      "Adult bone",
+      "Nerve tissue",
+      "Muscle"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q016",
+    "lectureId": "bio-t4",
+    "text": "Which group of tissues has high radiosensitivity?",
+    "options": [
+      "Lymphoid organs, stem cells, and reproductive cells",
+      "Muscle, nerve tissue, and adult bone",
+      "Skin and optic lens",
+      "Kidney and growing cartilage"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q017",
+    "lectureId": "bio-t4",
+    "text": "Which of the following tissues has intermediate radiosensitivity?",
+    "options": [
+      "Bone marrow",
+      "Kidney",
+      "Lymphocytes",
+      "Nerve tissue"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q018",
+    "lectureId": "bio-t4",
+    "text": "The liver and the epithelium of the alimentary canal are classified as having:",
+    "options": [
+      "Intermediate radiosensitivity",
+      "High radiosensitivity",
+      "Low radiosensitivity",
+      "No radiosensitivity"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q019",
+    "lectureId": "bio-t4",
+    "text": "Which of the following tissues has low radiosensitivity?",
+    "options": [
+      "Bone marrow",
+      "Optic lens",
+      "Spleen",
+      "Lymphocytes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q020",
+    "lectureId": "bio-t4",
+    "text": "The least effect of radiation is seen in:",
+    "options": [
+      "Nerve tissue and adult bone",
+      "Bone marrow and spleen",
+      "Stem cells and lymphocytes",
+      "Intestine and reproductive cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q021",
+    "lectureId": "bio-t4",
+    "text": "Which statement is correct regarding somatic effects?",
+    "options": [
+      "They are seen in the irradiated person and are not transmitted to future generations",
+      "They appear only in offspring",
+      "They affect only ova and sperm",
+      "They can never cause cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q022",
+    "lectureId": "bio-t4",
+    "text": "Which statement is correct regarding genetic effects?",
+    "options": [
+      "They are always seen in the exposed person",
+      "They are not seen in the exposed person, mutations affect offspring, and the damage cannot be repaired",
+      "They are easily repaired",
+      "They affect only skin cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q023",
+    "lectureId": "bio-t4",
+    "text": "Which of the following are examples of somatic effects?",
+    "options": [
+      "Cataracts, cancer, and leukemia",
+      "Mutations in offspring only",
+      "Changes in ova only",
+      "Hereditary disease only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q024",
+    "lectureId": "bio-t4",
+    "text": "Which comparison of somatic and genetic cells is correct?",
+    "options": [
+      "Somatic cells are ova and sperm; genetic cells are all body cells except reproductive cells",
+      "Somatic cells are all body cells except reproductive cells; genetic cells are ova and sperm",
+      "Both are always reproductive cells only",
+      "Both never include ova and sperm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q025",
+    "lectureId": "bio-t4",
+    "text": "Radiation effects that appear within minutes, days, or weeks after exposure are called:",
+    "options": [
+      "Short-term effects",
+      "Long-term effects",
+      "Genetic effects",
+      "Delayed effects"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q026",
+    "lectureId": "bio-t4",
+    "text": "Short-term effects of radiation are associated with:",
+    "options": [
+      "Large amounts of radiation absorbed in a short time",
+      "Small amounts absorbed over many years",
+      "No radiation exposure",
+      "Routine dental x-rays"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q027",
+    "lectureId": "bio-t4",
+    "text": "Nuclear accident and atomic-bomb exposure are examples of exposure causing:",
+    "options": [
+      "Long-term effects",
+      "Short-term effects",
+      "No biological effects",
+      "Only genetic effects"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "bio-t4-q028",
+    "lectureId": "bio-t4",
+    "text": "Which of the following are symptoms of Acute Radiation Syndrome (ARS)?",
+    "options": [
+      "Nausea and vomiting",
+      "Improved appetite",
+      "Increased hair growth",
+      "Better vision"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q029",
+    "lectureId": "bio-t4",
+    "text": "Long-term effects of radiation appear:",
+    "options": [
+      "After decades or generations",
+      "Within minutes of exposure",
+      "Within a few hours only",
+      "Only during the exposure"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q030",
+    "lectureId": "bio-t4",
+    "text": "Long-term effects of radiation are associated with:",
+    "options": [
+      "Small amounts of radiation absorbed repeatedly over a long period",
+      "Large amounts absorbed in minutes",
+      "Atomic-bomb exposure only",
+      "No radiation at all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bio-t4-q031",
+    "lectureId": "bio-t4",
+    "text": "Induction of cancer, birth abnormalities, and genetic defects are linked to:",
+    "options": [
+      "Short-term effects",
+      "Acute Radiation Syndrome only",
+      "Long-term effects",
+      "No radiation exposure"
+    ],
+    "correct": 2
+  }
+]
