@@ -72,7 +72,7 @@ const CORRECT = { 'demo-l1': [2, 2, 1], 'demo-l2': [1, 3, 2] };
     assert.equal(p.$('#authorName').textContent, 'مقتدى الكناني');
     assert.equal(p.$$('.lecture-card').length, 8);
     assert.deepEqual(p.$$('.lecture-meta').map(x => x.textContent), ['14 سؤال', '21 سؤال', '46 سؤال', '24 سؤال', '26 سؤال', '17 سؤال', '7 سؤال', '31 سؤال']);
-    assert.deepEqual(p.$$('.section-head h2').map(x => x.textContent), ['📚 مرشحات البايو', '📚 الأسئلة الإضافية']);
+    assert.deepEqual(p.$$('.section-head h2').map(x => x.textContent), ['📚 مرشحات البايو', '📚 الأسئلة الإضافية']); assert.equal(p.$('.section-head .badge'), null);
     assert.equal(p.w.QDU.App.content.questions.length, 186);
     assert.ok(!p.$('#demoBanner'));
     assert.ok(!fs.existsSync(path.join(ROOT, 'demo')));
