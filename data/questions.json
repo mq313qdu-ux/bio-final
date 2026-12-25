@@ -1116,42 +1116,6 @@
     "correct": 0
   },
   {
-    "id": "bio-leuk-q013",
-    "lectureId": "bio-leuk",
-    "text": "Examples of immunotherapy for selected leukemia patients include:",
-    "options": [
-      "Antibiotics and antifungals",
-      "Monoclonal antibodies and CAR T-cell therapy",
-      "Red blood cell and platelet transfusions",
-      "High-energy radiation in specific situations"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "bio-leuk-q014",
-    "lectureId": "bio-leuk",
-    "text": "Which statement best describes stem cell transplantation in leukemia?",
-    "options": [
-      "Replaces diseased blood-forming cells with healthy stem cells after intensive treatment",
-      "Is a routine treatment for every patient",
-      "Uses medicines that act on specific genetic changes",
-      "Increases the number of blast cells"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "bio-leuk-q015",
-    "lectureId": "bio-leuk",
-    "text": "Active monitoring without immediate treatment may be used for some patients with:",
-    "options": [
-      "Fast-growing acute leukemias",
-      "Slow-growing chronic leukemias",
-      "Acute lymphoblastic leukemia in children",
-      "Every newly diagnosed patient"
-    ],
-    "correct": 1
-  },
-  {
     "id": "bio-leuk-q016",
     "lectureId": "bio-leuk",
     "text": "Which fast-growing leukemia is the most common acute type in adults?",
